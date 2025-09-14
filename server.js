@@ -40,9 +40,10 @@ app.get("/", async (req, res) => {
 });
 
 // Start the server
-app.listen(4300, () => {
-  console.log("server started");
-  console.log("✅ Connected to MongoDB");
+
+const PORT = process.env.PORT || 4300;
+app.listen(PORT, () => {
+  console.log(`🚀 Server started on port ${PORT}`);
 });
 
 
